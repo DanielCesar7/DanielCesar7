@@ -6,4 +6,4 @@
 
 ## CWE
 
-- <b><a href="CWES/CWES.md">CWES</a></b> - **Fecha de resolución**: -
+- <b><a href="CWES/CWES.md">CWES</a></b> - **Fecha de resolución**: - 27/11/2026
